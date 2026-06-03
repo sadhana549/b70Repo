@@ -1,0 +1,9 @@
+<mvc:View xmlns:chart="sap.fe.macros.chart" controllerName="com.apple.b70sapui5.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <Button text = "This is a sample button"></Button>
+        </content>
+    </page>        
+</mvc:View>
